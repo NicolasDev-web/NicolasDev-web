@@ -100,6 +100,19 @@ Built on a Medallion-style architecture adapted for AI workflows: Bronze ingesti
 
 ---
 
+## More Live Projects
+
+| Project | What it is | Try it |
+|:--|:--|:--:|
+| [Rastro](https://github.com/NicolasDev-web/Rastro) | Independent investigation tracing federal parliamentary amendments sent to Ceará — CGU, IBGE and Congress open data, Python pipelines and a Next.js site | [**Open →**](https://rastro-ruby.vercel.app) |
+| [Fôlego](https://github.com/NicolasDev-web/Folego) | Data story on credit, loan arrears, formal jobs and income across Ceará's 184 municipalities — BCB, IBGE and Novo Caged | [**Open →**](https://folego-vert.vercel.app/) |
+| [Pergunte à Reforma](https://github.com/NicolasDev-web/pergunte-a-reforma) | AI agent for Brazil's tax reform: computes CBS/IBS/IS with the Receita Federal's official engine and cites LC 214/2025 — MCP connector for Claude, ChatGPT and Gemini | [**Open →**](https://pergunte-a-reforma.vercel.app) |
+| [Fortaleza de Bike](https://github.com/NicolasDev-web/fortaleza-de-bike) | Interactive map of Fortaleza's cycling network plus a 3D bike race along Beira-Mar — Leaflet and Three.js on city open data | [**Open →**](https://fortaleza-de-bike.vercel.app) |
+| [Operação Portal](https://github.com/NicolasDev-web/operacao-portal) | Turn-based educational battle game about functions (injective, surjective, bijective) for Discrete Math at UNIFOR — Canvas 2D and Web Audio | [**Play →**](https://operacao-portal.vercel.app) |
+| [Portfolio](https://github.com/NicolasDev-web/Portfolio) | My data & BI portfolio — TypeScript, React and Vite | [**Open →**](https://nicolassantos.vercel.app/) |
+
+---
+
 <details>
 <summary><b>More projects</b></summary>
 
@@ -110,11 +123,11 @@ Built on a Medallion-style architecture adapted for AI workflows: Bronze ingesti
 | [Agente TCE](https://github.com/NicolasDev-web/Agente_TCE) | LangGraph agent for semantic and SQL search over public contracts, with PostgreSQL + pgvector hybrid retrieval and Langfuse tracing · in development |
 | [NoteAI](https://github.com/NicolasDev-web/NoteAI) | Local-first desktop notes app with on-device LLM inference — Rust, Tauri 2 and llama.cpp |
 | [Student AI-Impact Warehouse](https://github.com/NicolasDev-web/dw-impacto-ia-estudantes) | Star-schema design for an analytics warehouse — declared grain, junk dimension, open modelling trade-offs. Design doc; SQL not yet implemented |
+| [Titanic Survival Simulator](https://github.com/NicolasDev-web/titanic-simulador) | pandas ETL and a scikit-learn Random Forest exported to JavaScript, running in the browser with a collision animation |
 | [Churn Prediction](https://github.com/NicolasDev-web/ChurnPrediction) | End-to-end customer churn modelling in a Jupyter workflow |
 | [Facebook Ego Networks](https://github.com/NicolasDev-web/TrabalhoGrafosFacebook) | Structural analysis of scale-free behaviour in social graphs |
 | [Dijkstra](https://github.com/NicolasDev-web/-AlgoritmoDeDijkstra) · [MST](https://github.com/NicolasDev-web/ArvoreGeradoraMinima) · [Graph Coloring](https://github.com/NicolasDev-web/ProblemadeColoracaoemGrafos) | Graph algorithm implementations in Python and Java |
 | [OS Process Scheduler Simulator](https://github.com/NicolasDev-web/Simulador-de-Processos-e-Escalonamento---SO) | Process scheduling simulator built from scratch in Java |
-| [Portfolio](https://github.com/NicolasDev-web/Portfolio) | Source for [nicolassantos.vercel.app](https://nicolassantos.vercel.app/), built with TypeScript and React |
 
 </details>
 
